@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">tugas2</string>
+
+    <string-array name="jabatan">
+        <item>Mahasiswa</item>
+        <item>Dosen</item>
+        <item>Staff</item>
+    </string-array>
+
+    <string-array name="gender">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+</resources>
